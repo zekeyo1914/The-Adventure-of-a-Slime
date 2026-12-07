@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Slime Dungeon</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d16;--fg:#bfe;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b0d16;--fg:#bfe}}
+:root[data-theme="dark"]{--bg:#0b0d16;--fg:#bfe}
+html,body{height:100%;margin:0;background:var(--bg);color:var(--fg);font-family:"Press Start 2P",monospace}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center}
+canvas{width:min(100vw,calc((100vh - 40px)*16/9));image-rendering:pixelated;background:#000;max-width:100%}
+p{font-size:8px;margin:8px;text-align:center;opacity:.7}
+</style></head><body>
+<canvas id="c" width="480" height="270"></canvas>
+<p>WASD/Arrows move · SPACE slam · J / click goo · SHIFT dodge · TAB bag (1-8 use) · E talk / stash · P pause</p>
+<!-- Plain scripts (no ES modules) so the game also runs when index.html is simply double-clicked.
+     Load order matters: each file only uses things defined in files above it, or inside functions. -->
+<script src="js/config.js"></script>
+<script src="js/util.js"></script>
+<script src="js/state.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/input.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/level.js"></script>
+<script src="js/player.js"></script>
+<script src="js/enemies.js"></script>
+<script src="js/combat.js"></script>
+<script src="js/items.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/lobby.js"></script>
+<script src="js/furniture.js"></script>
+<script src="js/npc.js"></script>
+<script src="js/save.js"></script>
+<script src="js/render.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/scenes.js"></script>
+<script src="js/main.js"></script>
+</body></html>
